@@ -1,85 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <title>Ali's Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
-    <nav>
-        <h1>
-            ALI'S PORTFOLIO
-        </h1>
-        <ul>
-            <li>
-                <a href="">home</a>
-            </li>
-            <li>
-                <a href="">about</a>
-            </li>
-            <li>
-                <a href="">work</a>
-            </li>
-            <li>
-                <a href="">resume</a>
-            </li>
-            <li>
-                <a href="">contact</a>
-            </li>
+
+    <nav class="navbar">
+        <h1 class="logo">ALI'S PORTFOLIO</h1>
+        <ul class="nav-links">
+            <li><a href="#about">about</a></li>
+            <li><a href="#work">work</a></li>
+            <li><a href="#resume">resume</a></li>
+            <li><a href="#contact">contact</a></li>
         </ul>
     </nav>
-    <hr>
-    <hr>
+
+    <header class="hero">
+        <h2>Hello, I'm Ali </h2>
+        <p>A beginner web developer</p>
+    </header>
+
     <main>
-        <section>
-            <h2>ABOUT</h2>
-            <p>Hi, I'm Ali. I'm currently studying web development and passionate about creating engaging and
-                user-friendly websites. I love learning new technologies and improving my skills to build modern web
-                applications.</p>
+        <section id="about" class="section">
+            <h2>ABOUT ME</h2>
+            <p>
+                I'm learning web development and enjoying building simple and
+                clean websites using HTML and CSS.
+            </p>
         </section>
-        <section>
+
+        <section id="work" class="section light">
             <h2>WORK</h2>
             <p>
-                I previously worked as an English teacher, where I helped students improve their language skills and
-                developed strong communication, presentation, and organizational abilities
+                I worked as an English teacher and developed communication and
+                presentation skills.
             </p>
         </section>
-        <section>
-            <h2>RESUME</h2>
-            <h3>Skills</h3>
+
+        <section id="resume" class="section">
+            <h2>SKILLS</h2>
             <ul>
-                <li>HTML & CSS basics</li>
-                <li>Responsive Web Design</li>
-                <li>Git & GitHub (Basics)</li>
-                <li>Communication & Teaching Skills</li>
+                <li>HTML basics</li>
+                <li>CSS basics</li>
+                <li>GitHub basics</li>
             </ul>
-            <h3>Experience</h3>
-            <p><strong>English Teacher</strong><br>
-                Language Institute<br>
-            </p>
-            <ul>
-                <li>Taught English to beginner and intermediate students</li>
-                <li>Prepared lesson plans and learning materials</li>
-                <li>Improved students speaking and writing skills</li>
-            </ul>
-            <h3>Career Goal</h3>
-            <p>To become a skilled web developer and build modern, user-friendly websites while continuously learning
-                new technologies.</p>
         </section>
-        <section>
+
+        <section id="contact" class="section light">
             <h2>CONTACT</h2>
-            <input type="email" placeholder="enter your email">
-            <br>
-            <br>
-            <input type="number" placeholder="enter your number">
+            <input type="email" placeholder="Your email">
+            <br><br>
+            <input type="number" placeholder="Your number">
         </section>
-        <hr>
-        <hr>
-        <footer>
-            <p>all right reserved &copy;</p>
-        </footer>
     </main>
+
+    <footer class="footer">
+        <p>© 2026 Ali. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
